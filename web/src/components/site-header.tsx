@@ -43,7 +43,7 @@ export default function SiteHeader() {
             href="/#tijdmachine"
             className="inline-flex min-h-11 items-center border-b-2 border-transparent transition-colors hover:border-(--ssc-ibis-red)/70 hover:text-(--ssc-river-night)"
           >
-            Tijdmachine
+            Suriname Time Machine
           </a>
           <a
             href="/#team"

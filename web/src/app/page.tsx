@@ -197,7 +197,7 @@ export default function Home() {
           <div className="overflow-hidden rounded-2xl border border-(--ssc-kankantrie-canopy)/20 bg-(--ssc-story-parchment)">
             <div className="bg-(--ssc-ibis-red) px-5 py-6 text-(--ssc-story-parchment) sm:px-8 lg:px-10">
               <p className="text-sm font-semibold uppercase tracking-[0.12em]">
-                Terugblik ·{' '}
+                Verslag ·{' '}
                 <time dateTime="2026-11-29">29 november 2026</time>
               </p>
               <h2 id="launch-heading" className="mt-3 max-w-3xl text-3xl leading-tight sm:text-5xl">
@@ -206,24 +206,127 @@ export default function Home() {
             </div>
 
             <div className="p-5 sm:p-8 lg:p-10">
-              <p className="max-w-3xl text-lg leading-8">
-                Op zondag 29 november 2026 lanceerden we samen met de Suriname
-                Time Machine het Sranan Story Collective in Zandkasteel,
-                Amsterdam-Zuidoost. Het werd een middag met een talkshow,
-                verhalen over meegebrachte voorwerpen en een afsluitende
-                borrel. Dank aan iedereen die erbij was!
-              </p>
-              <p className="mt-4 max-w-3xl text-lg leading-8">
-                Wil je op de hoogte blijven of zelf een verhaal delen? Mail ons
-                op{' '}
-                <a
-                  href="mailto:Srananstorycollective@huygens.knaw.nl"
-                  className="border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
-                >
-                  Srananstorycollective@huygens.knaw.nl
-                </a>
-                .
-              </p>
+              <div className="max-w-3xl space-y-4 text-lg leading-8">
+                <p>
+                  Op zondag 29 november 2026 is het Sranan Story Collective
+                  gelanceerd in het Zandkasteel in Amsterdam-Zuidoost, samen met
+                  de Suriname Time Machine. Ondanks weer en wind zat de zaal vol
+                  met mensen die willen meedenken over hoe de Surinaamse
+                  geschiedenis toegankelijker kan worden, voor iedereen van wie
+                  die geschiedenis is.
+                </p>
+              </div>
+
+              <h3 className="mt-8 text-2xl text-(--ssc-kankantrie-root) sm:text-3xl">
+                Voorwerpen en verhalen
+              </h3>
+              <div className="mt-3 max-w-3xl space-y-4 text-lg leading-8">
+                <p>
+                  Bezoekers was gevraagd een voorwerp mee te nemen dat hen met
+                  Suriname verbindt. Daardoor ontstonden meteen overal
+                  gesprekken. Hariëtte Mingoen liet oorbellen van Surinaams goud
+                  zien, een erfstuk van haar moeder. Ruben Brave bracht een
+                  collage mee van zijn dochters met een pauwenbloem van Maria
+                  Sibylla Merian. Jan Sjaarda, die opgroeide in Suriname, toonde
+                  zijn boek met foto&apos;s die zijn vader in de jaren 1950 en
+                  1960 maakte. Zulke voorwerpen en verhalen laten zien wat er
+                  niet in het officiële koloniale archief staat.
+                </p>
+              </div>
+
+              <div className="mt-6 grid gap-6 sm:grid-cols-2">
+                <figure>
+                  <Image
+                    src="/lancering-2026/mingoen-djasmadi-oorbellen.webp"
+                    alt="Hariëtte Mingoen en Lisa Djasmadi aan een tafel; Hariëtte houdt gouden oorbellen omhoog."
+                    width={1600}
+                    height={1200}
+                    sizes="(min-width: 1152px) 500px, (min-width: 640px) 45vw, calc(100vw - 72px)"
+                    className="h-auto w-full rounded-lg"
+                  />
+                  <figcaption className="mt-2 text-base leading-7 text-(--ssc-river-night)/85">
+                    Hariëtte Mingoen (l), voorzitter van STICHJI, en Lisa
+                    Djasmadi, die de samenwerking tussen STICHJI en de Suriname
+                    Time Machine uitvoert. Hariëtte toont oorbellen van
+                    Surinaams goud, een erfstuk van haar moeder.
+                  </figcaption>
+                </figure>
+                <figure>
+                  <Image
+                    src="/lancering-2026/brave-lalbahadoersing-collage.webp"
+                    alt="Ruben Brave en Bikram Lalbahadoersing; Ruben toont een ingelijste collage."
+                    width={1600}
+                    height={1200}
+                    sizes="(min-width: 1152px) 500px, (min-width: 640px) 45vw, calc(100vw - 72px)"
+                    className="h-auto w-full rounded-lg"
+                  />
+                  <figcaption className="mt-2 text-base leading-7 text-(--ssc-river-night)/85">
+                    Ruben Brave (l) en Bikram Lalbahadoersing. Ruben toont een
+                    collage van een afbeelding van zijn dochters en een
+                    pauwenbloem van Maria Sibylla Merian, als symbool van
+                    vrouwelijke veerkracht en autonomie. Meer:{' '}
+                    <a
+                      href="https://www.wisolidariteit.nl/essay/hoop-als-erfenis"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
+                    >
+                      Hoop als erfenis
+                    </a>
+                    .
+                  </figcaption>
+                </figure>
+              </div>
+
+              <h3 className="mt-10 text-2xl text-(--ssc-kankantrie-root) sm:text-3xl">
+                Talkshow
+              </h3>
+              <div className="mt-3 max-w-3xl space-y-4 text-lg leading-8">
+                <p>
+                  In de talkshow onder leiding van Dewi van Leeuwen Sastromedjo
+                  spraken Ragna Indra Heidweiler, Carlo Hoop, Jonathan Tjien
+                  Fooh en Uriël Sabajo over de gaten in het koloniale archief,
+                  en daarmee ook in de Suriname Time Machine. Het gesprek
+                  leverde veel suggesties op om die gaten te vullen: vooral met
+                  oral history, maar bijvoorbeeld ook met dansliederen.
+                </p>
+              </div>
+              <figure className="mt-6">
+                <Image
+                  src="/lancering-2026/talkshow.webp"
+                  alt="Vijf mensen op een podium in gesprek tijdens de talkshow."
+                  width={1600}
+                  height={784}
+                  sizes="(min-width: 1152px) 1024px, calc(100vw - 72px)"
+                  className="h-auto w-full rounded-lg"
+                />
+                <figcaption className="mt-2 text-base leading-7 text-(--ssc-river-night)/85">
+                  Talkshow met (v.l.n.r.) Ragna Indra Heidweiler, Carlo Hoop,
+                  Jonathan Tjien Fooh en Uriël Sabajo, onder leiding van Dewi
+                  van Leeuwen Sastromedjo (r).
+                </figcaption>
+              </figure>
+
+              <div className="mt-10 max-w-3xl space-y-4 text-lg leading-8">
+                <p>
+                  Dank aan iedereen die erbij was, aan de panelleden en aan
+                  iedereen die de middag mogelijk maakte. Het Sranan Story
+                  Collective en de Suriname Time Machine worden vanuit het
+                  Huygens Instituut gesteund door de KNAW (Citizen Science
+                  Incubator) en Stichting Pica.
+                </p>
+                <p>
+                  Dit is pas het begin. Wil je op de hoogte blijven of zelf een
+                  verhaal delen? Mail ons op{' '}
+                  <a
+                    href="mailto:Srananstorycollective@huygens.knaw.nl"
+                    className="[overflow-wrap:anywhere] border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
+                  >
+                    Srananstorycollective@huygens.knaw.nl
+                  </a>
+                  .
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -261,7 +364,7 @@ export default function Home() {
               Wat is Suriname Time Machine?
             </h2>
             <p className="mt-4 leading-8 text-(--ssc-river-night)/92">
-              De Tijdmachine integreert een steeds groeiend aantal databanken
+              De Suriname Time Machine integreert een steeds groeiend aantal databanken
               uit het Surinaamse verleden, beheerd door verschillende
               erfgoedinstellingen, op een digitale kaart. Onderzoekers kunnen
               daardoor efficiënter en nauwkeuriger werken. Mensen die hun
