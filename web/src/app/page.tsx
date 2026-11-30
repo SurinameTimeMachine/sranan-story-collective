@@ -195,7 +195,18 @@ export default function Home() {
           className="mx-auto mb-12 w-full max-w-6xl px-4 sm:px-12"
         >
           <div className="flex flex-col gap-6 rounded-2xl bg-(--ssc-kankantrie-canopy) px-5 py-7 text-(--ssc-story-parchment) sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-10">
-            <div className="max-w-3xl">
+            <div className="flex max-w-3xl items-start gap-5">
+              <div className="hidden shrink-0 rounded-full bg-(--ssc-story-parchment) p-3 sm:block">
+                <Image
+                  src="/ssc-logo.svg"
+                  alt=""
+                  width={320}
+                  height={350}
+                  aria-hidden="true"
+                  className="h-20 w-auto"
+                />
+              </div>
+              <div>
               <h2
                 id="newsletter-heading"
                 className="text-3xl leading-tight sm:text-4xl"
@@ -218,6 +229,7 @@ export default function Home() {
                 </a>
                 .
               </p>
+              </div>
             </div>
             <a
               href="https://forms.cloud.microsoft/e/BzqRkgjGha"
