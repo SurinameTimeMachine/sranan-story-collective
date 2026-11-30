@@ -287,8 +287,9 @@ export default function Home() {
                   spraken Ragna Indra Heidweiler, Carlo Hoop, Jonathan Tjien
                   Fooh en Uriël Sabajo over de gaten in het koloniale archief,
                   en daarmee ook in de Suriname Time Machine. Het gesprek
-                  leverde veel suggesties op om die gaten te vullen: vooral met
-                  oral history, maar bijvoorbeeld ook met dansliederen.
+                  leverde veel suggesties op om die gaten te vullen, zoals
+                  mondelinge geschiedenis, liederen, scheepsjournalen en
+                  hedendaagse kunst.
                 </p>
               </div>
               <figure className="mt-6">
@@ -311,9 +312,9 @@ export default function Home() {
                 <p>
                   Dank aan iedereen die erbij was, aan de panelleden en aan
                   iedereen die de middag mogelijk maakte. Het Sranan Story
-                  Collective en de Suriname Time Machine worden vanuit het
-                  Huygens Instituut gesteund door de KNAW (Citizen Science
-                  Incubator) en Stichting Pica.
+                  Collective en de Suriname Time Machine worden ondersteund
+                  door het Huygens Instituut, de KNAW (Citizen Science
+                  Incubator), Stichting Pica en de KB.
                 </p>
                 <p>
                   Dit is pas het begin. Wil je op de hoogte blijven of zelf een
