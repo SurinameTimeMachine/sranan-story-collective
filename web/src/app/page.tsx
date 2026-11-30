@@ -190,106 +190,157 @@ export default function Home() {
         </header>
 
         <section
-          id="save-the-date"
+          id="lancering"
           aria-labelledby="launch-heading"
           className="mx-auto mb-12 w-full max-w-6xl px-4 sm:px-12"
         >
           <div className="overflow-hidden rounded-2xl border border-(--ssc-kankantrie-canopy)/20 bg-(--ssc-story-parchment)">
             <div className="bg-(--ssc-ibis-red) px-5 py-6 text-(--ssc-story-parchment) sm:px-8 lg:px-10">
               <p className="text-sm font-semibold uppercase tracking-[0.12em]">
-                Sranan Story Collective × Suriname Tijd Machine
+                Verslag ·{' '}
+                <time dateTime="2026-11-29">29 november 2026</time>
               </p>
               <h2 id="launch-heading" className="mt-3 max-w-3xl text-3xl leading-tight sm:text-5xl">
-                Kom naar de lancering van het Sranan Story Collective!
+                Het Sranan Story Collective is gelanceerd
               </h2>
-              <p className="mt-4 text-xl">Ontdek. Beleef. Verbind.</p>
             </div>
 
-            <div className="grid gap-8 p-5 sm:p-8 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-start lg:gap-10 lg:p-10">
-              <div>
-                <p className="text-lg leading-8">
-                  Een bijzondere middag van Sranan Story Collective en Suriname
-                  Tijd Machine. Samen lanceren we ons gloednieuwe collectief!
+            <div className="p-5 sm:p-8 lg:p-10">
+              <div className="max-w-3xl space-y-4 text-lg leading-8">
+                <p>
+                  Op zondag 29 november 2026 is het Sranan Story Collective
+                  gelanceerd in het Zandkasteel in Amsterdam-Zuidoost, samen met
+                  de Suriname Time Machine. Ondanks weer en wind zat de zaal vol
+                  met mensen die willen meedenken over hoe de Surinaamse
+                  geschiedenis toegankelijker kan worden, voor iedereen van wie
+                  die geschiedenis is.
                 </p>
+              </div>
+              <figure className="mt-6">
+                <Image
+                  src="/lancering-2026/publiek.webp"
+                  alt="Een volle zaal met publiek in het Zandkasteel tijdens de lancering."
+                  width={1600}
+                  height={971}
+                  sizes="(min-width: 1152px) 1024px, calc(100vw - 72px)"
+                  className="h-auto w-full rounded-lg"
+                />
+                <figcaption className="mt-2 text-base leading-7 text-(--ssc-river-night)/85">
+                  Een volle zaal in het Zandkasteel, Amsterdam-Zuidoost.
+                </figcaption>
+              </figure>
 
-                <dl className="mt-6 space-y-5 text-lg leading-8">
-                  <div>
-                    <dt className="font-semibold text-(--ssc-ibis-red)">Datum</dt>
-                    <dd>
-                      <time dateTime="2026-11-29" className="font-semibold">
-                        Zondag 29 november 2026
-                      </time>
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-semibold text-(--ssc-ibis-red)">Tijd</dt>
-                    <dd>
-                      <span className="block">Inloop vanaf 14:00 uur</span>
-                      <span className="block">Start programma 14:15 uur</span>
-                      <span className="block">Afsluitende borrel tot 17:30 uur</span>
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-semibold text-(--ssc-ibis-red)">Locatie</dt>
-                    <dd>
-                      <span className="block font-semibold">Zandkasteel</span>
-                      <span className="block">Bijlmerplein 888<br />1102 MG Amsterdam-Zuidoost</span>
-                      <p className="mt-1 text-base leading-7">
-                        Goed bereikbaar met het OV, op loopafstand van station
-                        Amsterdam Bijlmer-ArenA.
-                      </p>
-                    </dd>
-                  </div>
-                </dl>
-
-                <div className="mt-6 rounded-xl bg-(--ssc-kankantrie-canopy) p-5 text-(--ssc-story-parchment) sm:p-6">
-                  <div className="flex flex-col items-start gap-4">
-                    <div>
-                      <p className="text-xl font-semibold">Er zijn maximaal 100 plaatsen.</p>
-                      <p className="mt-2 leading-7">Verzeker je van een plek bij de lancering.</p>
-                    </div>
-                    <a
-                      href="https://forms.gle/JXyYdhcaZqjm9niN7"
-                      className="inline-flex min-h-12 w-full sm:w-auto shrink-0 items-center justify-center rounded-lg bg-(--ssc-story-parchment) px-6 py-3 text-lg font-semibold text-(--ssc-river-night)! transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--ssc-story-parchment)"
-                    >
-                      Meld je aan
-                      <span aria-hidden="true" className="ml-3">→</span>
-                    </a>
-                  </div>
-                  <p className="mt-5 text-base leading-7">Aanmelden via Google Forms.</p>
-                  <p className="mt-1 max-w-3xl text-base leading-7">
-                    Je gegevens worden uitsluitend gebruikt voor de organisatie van
-                    dit evenement, tenzij je expliciet toestemming geeft voor onze
-                    nieuwsbrief.
-                  </p>
-                </div>
-
-                <h3 className="mt-7 text-3xl text-(--ssc-kankantrie-root)">
-                  Wat kun je verwachten?
-                </h3>
-                <ul className="mt-4 space-y-3 text-lg leading-8">
-                  <IbisBullet text="Een inspirerend middagprogramma met een talkshow vol verhalen en verbinding." />
-                  <IbisBullet text="Ruimte om te netwerken met gelijkgestemden." />
-                  <IbisBullet text="Een gezellige afsluitende borrel om na te praten." />
-                </ul>
+              <h3 className="mt-8 text-2xl text-(--ssc-kankantrie-root) sm:text-3xl">
+                Voorwerpen en verhalen
+              </h3>
+              <div className="mt-3 max-w-3xl space-y-4 text-lg leading-8">
+                <p>
+                  Bezoekers was gevraagd een voorwerp mee te nemen dat hen met
+                  Suriname verbindt. Daardoor ontstonden meteen overal
+                  gesprekken. Hariëtte Mingoen liet oorbellen van Surinaams goud
+                  zien, een erfstuk van haar moeder. Ruben Brave bracht een
+                  collage mee van zijn dochters met een pauwenbloem van Maria
+                  Sibylla Merian. Jan Sjaarda, die opgroeide in Suriname, toonde
+                  zijn boek met foto&apos;s die zijn vader in de jaren 1950 en
+                  1960 maakte. Zulke voorwerpen en verhalen laten zien wat er
+                  niet in het officiële koloniale archief staat.
+                </p>
               </div>
 
-              <a
-                href="/lancering-29-november-2026.png"
-                className="mx-auto block w-full max-w-sm rounded-lg underline underline-offset-4 hover:decoration-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--ssc-river-night) lg:max-w-none"
-              >
+              <div className="mt-6 grid gap-6 sm:grid-cols-2">
+                <figure>
+                  <Image
+                    src="/lancering-2026/mingoen-djasmadi-oorbellen.webp"
+                    alt="Hariëtte Mingoen en Lisa Djasmadi aan een tafel; Hariëtte houdt gouden oorbellen omhoog."
+                    width={1600}
+                    height={1200}
+                    sizes="(min-width: 1152px) 500px, (min-width: 640px) 45vw, calc(100vw - 72px)"
+                    className="h-auto w-full rounded-lg"
+                  />
+                  <figcaption className="mt-2 text-base leading-7 text-(--ssc-river-night)/85">
+                    Hariëtte Mingoen (l), voorzitter van STICHJI, en Lisa
+                    Djasmadi, die de samenwerking tussen STICHJI en de Suriname
+                    Time Machine uitvoert. Hariëtte toont oorbellen van
+                    Surinaams goud, een erfstuk van haar moeder.
+                  </figcaption>
+                </figure>
+                <figure>
+                  <Image
+                    src="/lancering-2026/brave-lalbahadoersing-collage.webp"
+                    alt="Ruben Brave en Bikram Lalbahadoersing; Ruben toont een ingelijste collage."
+                    width={1600}
+                    height={1200}
+                    sizes="(min-width: 1152px) 500px, (min-width: 640px) 45vw, calc(100vw - 72px)"
+                    className="h-auto w-full rounded-lg"
+                  />
+                  <figcaption className="mt-2 text-base leading-7 text-(--ssc-river-night)/85">
+                    Ruben Brave (l) en Bikram Lalbahadoersing. Ruben toont een
+                    collage van een afbeelding van zijn dochters en een
+                    pauwenbloem van Maria Sibylla Merian, als symbool van
+                    vrouwelijke veerkracht en autonomie. Meer:{' '}
+                    <a
+                      href="https://www.wisolidariteit.nl/essay/hoop-als-erfenis"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
+                    >
+                      Hoop als erfenis
+                    </a>
+                    .
+                  </figcaption>
+                </figure>
+              </div>
+
+              <h3 className="mt-10 text-2xl text-(--ssc-kankantrie-root) sm:text-3xl">
+                Talkshow
+              </h3>
+              <div className="mt-3 max-w-3xl space-y-4 text-lg leading-8">
+                <p>
+                  In de talkshow onder leiding van Dewi van Leeuwen Sastromedjo
+                  spraken Ragna Indra Heidweiler, Carlo Hoop, Jonathan Tjien
+                  Fooh en Uriël Sabajo over de gaten in het koloniale archief,
+                  en daarmee ook in de Suriname Time Machine. Het gesprek
+                  leverde veel suggesties op om die gaten te vullen, zoals
+                  mondelinge geschiedenis, liederen, scheepsjournalen en
+                  hedendaagse kunst.
+                </p>
+              </div>
+              <figure className="mt-6">
                 <Image
-                  src="/lancering-29-november-2026.png"
-                  alt="Flyer voor de lancering van Sranan Story Collective op 29 november 2026 in Zandkasteel. Alle evenementgegevens staan ook in deze sectie."
-                  width={1120}
-                  height={1584}
-                  sizes="(min-width: 1024px) 320px, (min-width: 480px) 384px, calc(100vw - 72px)"
-                  className="h-auto w-full rounded-lg border border-(--ssc-kankantrie-root)/15"
+                  src="/lancering-2026/talkshow.webp"
+                  alt="Vijf mensen op een podium in gesprek tijdens de talkshow."
+                  width={1600}
+                  height={784}
+                  sizes="(min-width: 1152px) 1024px, calc(100vw - 72px)"
+                  className="h-auto w-full rounded-lg"
                 />
-                <span className="mt-3 inline-flex min-h-11 items-center text-base">
-                  Bekijk de flyer op volledig formaat
-                </span>
-              </a>
+                <figcaption className="mt-2 text-base leading-7 text-(--ssc-river-night)/85">
+                  Talkshow met (v.l.n.r.) Uriël Sabajo, Jonathan Tjien Fooh,
+                  Carlo Hoop en Ragna Indra Heidweiler, onder leiding van Dewi
+                  van Leeuwen Sastromedjo (r).
+                </figcaption>
+              </figure>
+
+              <div className="mt-10 max-w-3xl space-y-4 text-lg leading-8">
+                <p>
+                  Dank aan iedereen die erbij was, aan de panelleden en aan
+                  iedereen die de middag mogelijk maakte. Het Sranan Story
+                  Collective en de Suriname Time Machine worden ondersteund
+                  door het Huygens Instituut, de KNAW (Citizen Science
+                  Incubator), Stichting Pica en de KB Nationale Bibliotheek.
+                </p>
+                <p>
+                  Dit is pas het begin. Wil je op de hoogte blijven of zelf een
+                  verhaal delen? Mail ons op{' '}
+                  <a
+                    href="mailto:Srananstorycollective@huygens.knaw.nl"
+                    className="[overflow-wrap:anywhere] border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
+                  >
+                    Srananstorycollective@huygens.knaw.nl
+                  </a>
+                  .
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -327,7 +378,7 @@ export default function Home() {
               Wat is Suriname Time Machine?
             </h2>
             <p className="mt-4 leading-8 text-(--ssc-river-night)/92">
-              De Tijdmachine integreert een steeds groeiend aantal databanken
+              De Suriname Time Machine integreert een steeds groeiend aantal databanken
               uit het Surinaamse verleden, beheerd door verschillende
               erfgoedinstellingen, op een digitale kaart. Onderzoekers kunnen
               daardoor efficiënter en nauwkeuriger werken. Mensen die hun
