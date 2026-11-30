@@ -190,6 +190,52 @@ export default function Home() {
         </header>
 
         <section
+          id="nieuwsbrief"
+          aria-labelledby="newsletter-heading"
+          className="mx-auto mb-12 w-full max-w-6xl px-4 sm:px-12"
+        >
+          <div className="flex flex-col gap-6 rounded-2xl bg-(--ssc-kankantrie-canopy) px-5 py-7 text-(--ssc-story-parchment) sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-10">
+            <div className="max-w-3xl">
+              <h2
+                id="newsletter-heading"
+                className="text-3xl leading-tight sm:text-4xl"
+              >
+                Blijf op de hoogte
+              </h2>
+              <p className="mt-3 text-lg leading-8">
+                Wil je horen over nieuwe verhalen, bijeenkomsten en manieren om
+                mee te doen? Meld je aan voor de nieuwsbrief van het Sranan
+                Story Collective. We sturen hem ongeveer één keer per kwartaal.
+              </p>
+              <p className="mt-2 text-base leading-7 text-(--ssc-story-parchment)/85">
+                Je gegevens worden alleen gebruikt voor de nieuwsbrief. Afmelden
+                kan altijd. Zie ons{' '}
+                <a
+                  href="/privacy-policy#nieuwsbrief"
+                  className="border-b border-(--ssc-story-parchment)/60 pb-0.5 hover:border-(--ssc-story-parchment)"
+                >
+                  privacybeleid
+                </a>
+                .
+              </p>
+            </div>
+            <a
+              href="https://forms.cloud.microsoft/e/BzqRkgjGha"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 self-start rounded-full bg-(--ssc-story-parchment) px-7 py-3 text-lg font-semibold text-(--ssc-river-night) transition-colors hover:bg-white lg:self-center"
+            >
+              <span className="text-(--ssc-river-night)">
+                Meld je aan <span aria-hidden="true">→</span>
+              </span>
+              <span className="sr-only">
+                (opent een formulier in een nieuw venster)
+              </span>
+            </a>
+          </div>
+        </section>
+
+        <section
           id="lancering"
           aria-labelledby="launch-heading"
           className="mx-auto mb-12 w-full max-w-6xl px-4 sm:px-12"
@@ -317,8 +363,14 @@ export default function Home() {
                   Incubator), Stichting Pica en de KB.
                 </p>
                 <p>
-                  Dit is pas het begin. Wil je op de hoogte blijven of zelf een
-                  verhaal delen? Mail ons op{' '}
+                  Dit is pas het begin. Wil je op de hoogte blijven?{' '}
+                  <a
+                    href="#nieuwsbrief"
+                    className="border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
+                  >
+                    Meld je aan voor de nieuwsbrief
+                  </a>
+                  . Wil je zelf een verhaal delen? Mail ons op{' '}
                   <a
                     href="mailto:Srananstorycollective@huygens.knaw.nl"
                     className="[overflow-wrap:anywhere] border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
@@ -500,7 +552,14 @@ export default function Home() {
               Vanwege beperkte inzetbaarheid communiceren wij vooralsnog per
               kwartaal nieuwsbrieven en delen wij updates en
               contactmogelijkheden via de kanalen die op dat moment beschikbaar
-              zijn.
+              zijn. Je kunt je{' '}
+              <a
+                href="#nieuwsbrief"
+                className="border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
+              >
+                hier aanmelden voor de nieuwsbrief
+              </a>
+              .
             </p>
             <p className="mt-4 leading-8 text-(--ssc-river-night)/92">
               We komen graag in contact met iedereen die hieraan een bijdrage

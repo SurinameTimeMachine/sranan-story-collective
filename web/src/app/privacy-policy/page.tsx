@@ -4,20 +4,20 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Privacybeleid',
   description:
-    'Lees hoe Sranan Story Collective omgaat met privacy op deze website, inclusief de huidige situatie zonder actieve gegevensverzameling.',
+    'Lees hoe Sranan Story Collective omgaat met privacy op deze website en bij aanmelding voor de nieuwsbrief.',
   alternates: {
     canonical: '/privacy-policy',
   },
   openGraph: {
     title: 'Privacybeleid | Sranan Story Collective',
     description:
-      'Lees hoe Sranan Story Collective omgaat met privacy op deze website, inclusief de huidige situatie zonder actieve gegevensverzameling.',
+      'Lees hoe Sranan Story Collective omgaat met privacy op deze website en bij aanmelding voor de nieuwsbrief.',
     url: '/privacy-policy',
   },
   twitter: {
     title: 'Privacybeleid | Sranan Story Collective',
     description:
-      'Lees hoe Sranan Story Collective omgaat met privacy op deze website, inclusief de huidige situatie zonder actieve gegevensverzameling.',
+      'Lees hoe Sranan Story Collective omgaat met privacy op deze website en bij aanmelding voor de nieuwsbrief.',
   },
 };
 
@@ -31,15 +31,21 @@ export default function PrivacyPolicyPage() {
         Privacybeleid
       </h1>
       <p className="mt-4 text-sm text-(--ssc-river-night)/70">
-        Laatst bijgewerkt: 31 juli 2026
+        Laatst bijgewerkt: 30 november 2026
       </p>
 
       <section className="mt-10 space-y-4 leading-8 text-(--ssc-river-night)/92">
         <p>
           Sranan Story Collective (SSC) vindt een zorgvuldige omgang met
-          persoonsgegevens belangrijk. Op dit moment verzamelt deze website geen
-          persoonsgegevens van bezoekers via formulieren, accounts,
-          nieuwsbrieven of analysetools.
+          persoonsgegevens belangrijk. Deze website verzamelt geen
+          persoonsgegevens van bezoekers via accounts of analysetools. Alleen
+          als je je aanmeldt voor onze nieuwsbrief verwerken we je gegevens;
+          zie <a
+            href="#nieuwsbrief"
+            className="border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
+          >
+            Nieuwsbrief
+          </a>.
         </p>
         <p>
           Dit beleid is project-specifiek opgesteld voor deze website en sluit
@@ -54,7 +60,8 @@ export default function PrivacyPolicyPage() {
         </h2>
         <p className="mt-4 leading-8 text-(--ssc-river-night)/92">
           Via deze website verwerken we in beginsel geen direct herleidbare
-          persoonsgegevens. Als je doorklikt naar een externe website, geldt het
+          persoonsgegevens, met uitzondering van aanmeldingen voor de
+          nieuwsbrief. Als je doorklikt naar een externe website, geldt het
           privacybeleid van die externe partij.
         </p>
       </section>
@@ -64,10 +71,41 @@ export default function PrivacyPolicyPage() {
           Waarom verwerken we deze gegevens?
         </h2>
         <p className="mt-4 leading-8 text-(--ssc-river-night)/92">
-          Omdat er via deze website nu geen actieve persoonsgegevensverwerking
-          plaatsvindt, zijn deze doelen op dit moment beperkt. Bij toekomstige
+          Het enige doel is het versturen van de nieuwsbrief aan wie zich
+          daarvoor heeft aangemeld. Bij toekomstige
           uitbreiding van functionaliteiten (zoals formulieren) actualiseren we
           dit beleid.
+        </p>
+      </section>
+
+      <section
+        id="nieuwsbrief"
+        className="mt-10 space-y-4 leading-8 text-(--ssc-river-night)/92"
+      >
+        <h2 className="text-3xl text-(--ssc-kankantrie-canopy)">Nieuwsbrief</h2>
+        <p>
+          Aanmelden voor de nieuwsbrief gaat via een formulier van Microsoft
+          Forms in de beveiligde Microsoft 365-omgeving van de KNAW. We vragen
+          je naam, je e-mailadres, eventueel je interesses, en je toestemming
+          om je de nieuwsbrief te sturen.
+        </p>
+        <p>
+          We gebruiken deze gegevens alleen om je de nieuwsbrief van het Sranan
+          Story Collective te sturen, ongeveer één keer per kwartaal. Je
+          interesses helpen ons de nieuwsbrief beter te maken. Als we
+          overstappen op een nieuwsbriefdienst van de KNAW of het Huygens
+          Instituut, nemen we je gegevens daarin mee en laten we je dat weten.
+        </p>
+        <p>
+          Afmelden kan altijd, via de link in de nieuwsbrief of door te mailen
+          naar{' '}
+          <a
+            href="mailto:Srananstorycollective@huygens.knaw.nl"
+            className="[overflow-wrap:anywhere] border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
+          >
+            Srananstorycollective@huygens.knaw.nl
+          </a>
+          .
         </p>
       </section>
 
@@ -76,10 +114,9 @@ export default function PrivacyPolicyPage() {
           Rechtsgrond en bewaartermijnen
         </h2>
         <p>
-          Voor zover er geen persoonsgegevens worden verwerkt, zijn
-          bewaartermijnen niet van toepassing. Als dit verandert, verwerken we
-          gegevens uitsluitend op een geldige AVG-grondslag en niet langer dan
-          noodzakelijk.
+          Voor de nieuwsbrief is de grondslag je toestemming, en bewaren we je
+          gegevens tot je je afmeldt. Verder verwerken we gegevens uitsluitend
+          op een geldige AVG-grondslag en niet langer dan noodzakelijk.
         </p>
       </section>
 
@@ -88,8 +125,8 @@ export default function PrivacyPolicyPage() {
           Delen met derden
         </h2>
         <p>
-          SSC verkoopt geen persoonsgegevens. Voor de huidige website delen we
-          geen persoonsgegevens van bezoekers met derden.
+          SSC verkoopt geen persoonsgegevens. We delen geen
+          persoonsgegevens van bezoekers of nieuwsbriefabonnees met derden.
         </p>
       </section>
 
