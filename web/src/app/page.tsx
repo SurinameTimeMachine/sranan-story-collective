@@ -372,7 +372,7 @@ export default function Home() {
                   iedereen die de middag mogelijk maakte. Het Sranan Story
                   Collective en de Suriname Time Machine worden ondersteund
                   door het Huygens Instituut, de KNAW (Citizen Science
-                  Incubator), Stichting Pica en de KB.
+                  Incubator), Stichting Pica en de KB Nationale Bibliotheek.
                 </p>
                 <p>
                   Dit is pas het begin. Wil je op de hoogte blijven?{' '}
