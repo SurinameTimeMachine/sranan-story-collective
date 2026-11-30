@@ -315,9 +315,9 @@ export default function Home() {
                   className="h-auto w-full rounded-lg"
                 />
                 <figcaption className="mt-2 text-base leading-7 text-(--ssc-river-night)/85">
-                  Talkshow met (v.l.n.r.) Ragna Indra Heidweiler, Carlo Hoop,
+                  Talkshow met (v.r.n.l.) Ragna Indra Heidweiler, Carlo Hoop,
                   Jonathan Tjien Fooh en Uriël Sabajo, onder leiding van Dewi
-                  van Leeuwen Sastromedjo (r).
+                  van Leeuwen Sastromedjo (l).
                 </figcaption>
               </figure>
 
