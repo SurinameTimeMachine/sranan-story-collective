@@ -274,6 +274,19 @@ export default function Home() {
                   die geschiedenis is.
                 </p>
               </div>
+              <figure className="mt-6">
+                <Image
+                  src="/lancering-2026/publiek.webp"
+                  alt="Een volle zaal met publiek in het Zandkasteel tijdens de lancering."
+                  width={1600}
+                  height={971}
+                  sizes="(min-width: 1152px) 1024px, calc(100vw - 72px)"
+                  className="h-auto w-full rounded-lg"
+                />
+                <figcaption className="mt-2 text-base leading-7 text-(--ssc-river-night)/85">
+                  Een volle zaal in het Zandkasteel, Amsterdam-Zuidoost.
+                </figcaption>
+              </figure>
 
               <h3 className="mt-8 text-2xl text-(--ssc-kankantrie-root) sm:text-3xl">
                 Voorwerpen en verhalen
@@ -360,8 +373,8 @@ export default function Home() {
                   className="h-auto w-full rounded-lg"
                 />
                 <figcaption className="mt-2 text-base leading-7 text-(--ssc-river-night)/85">
-                  Talkshow met (v.l.n.r.) Ragna Indra Heidweiler, Carlo Hoop,
-                  Jonathan Tjien Fooh en Uriël Sabajo, onder leiding van Dewi
+                  Talkshow met (v.l.n.r.) Uriël Sabajo, Jonathan Tjien Fooh,
+                  Carlo Hoop en Ragna Indra Heidweiler, onder leiding van Dewi
                   van Leeuwen Sastromedjo (r).
                 </figcaption>
               </figure>
