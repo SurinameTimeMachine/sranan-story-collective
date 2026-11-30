@@ -28,8 +28,8 @@ export default function SiteHeader() {
           className="flex w-full flex-wrap items-center gap-x-3 gap-y-1 text-sm font-semibold text-(--ssc-river-night) lg:w-auto lg:gap-x-5"
         >
           <a
-            href="/#save-the-date"
-            className="inline-flex min-h-11 items-center border-b-2 border-(--ssc-ibis-red) text-(--ssc-ibis-red)"
+            href="/#lancering"
+            className="inline-flex min-h-11 items-center border-b-2 border-transparent transition-colors hover:border-(--ssc-ibis-red)/70 hover:text-(--ssc-river-night)"
           >
             Lancering
           </a>

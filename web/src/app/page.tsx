@@ -190,106 +190,40 @@ export default function Home() {
         </header>
 
         <section
-          id="save-the-date"
+          id="lancering"
           aria-labelledby="launch-heading"
           className="mx-auto mb-12 w-full max-w-6xl px-4 sm:px-12"
         >
           <div className="overflow-hidden rounded-2xl border border-(--ssc-kankantrie-canopy)/20 bg-(--ssc-story-parchment)">
             <div className="bg-(--ssc-ibis-red) px-5 py-6 text-(--ssc-story-parchment) sm:px-8 lg:px-10">
               <p className="text-sm font-semibold uppercase tracking-[0.12em]">
-                Sranan Story Collective × Suriname Tijd Machine
+                Terugblik ·{' '}
+                <time dateTime="2026-11-29">29 november 2026</time>
               </p>
               <h2 id="launch-heading" className="mt-3 max-w-3xl text-3xl leading-tight sm:text-5xl">
-                Kom naar de lancering van het Sranan Story Collective!
+                Het Sranan Story Collective is gelanceerd
               </h2>
-              <p className="mt-4 text-xl">Ontdek. Beleef. Verbind.</p>
             </div>
 
-            <div className="grid gap-8 p-5 sm:p-8 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-start lg:gap-10 lg:p-10">
-              <div>
-                <p className="text-lg leading-8">
-                  Een bijzondere middag van Sranan Story Collective en Suriname
-                  Tijd Machine. Samen lanceren we ons gloednieuwe collectief!
-                </p>
-
-                <dl className="mt-6 space-y-5 text-lg leading-8">
-                  <div>
-                    <dt className="font-semibold text-(--ssc-ibis-red)">Datum</dt>
-                    <dd>
-                      <time dateTime="2026-11-29" className="font-semibold">
-                        Zondag 29 november 2026
-                      </time>
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-semibold text-(--ssc-ibis-red)">Tijd</dt>
-                    <dd>
-                      <span className="block">Inloop vanaf 14:00 uur</span>
-                      <span className="block">Start programma 14:15 uur</span>
-                      <span className="block">Afsluitende borrel tot 17:30 uur</span>
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-semibold text-(--ssc-ibis-red)">Locatie</dt>
-                    <dd>
-                      <span className="block font-semibold">Zandkasteel</span>
-                      <span className="block">Bijlmerplein 888<br />1102 MG Amsterdam-Zuidoost</span>
-                      <p className="mt-1 text-base leading-7">
-                        Goed bereikbaar met het OV, op loopafstand van station
-                        Amsterdam Bijlmer-ArenA.
-                      </p>
-                    </dd>
-                  </div>
-                </dl>
-
-                <div className="mt-6 rounded-xl bg-(--ssc-kankantrie-canopy) p-5 text-(--ssc-story-parchment) sm:p-6">
-                  <div className="flex flex-col items-start gap-4">
-                    <div>
-                      <p className="text-xl font-semibold">Er zijn maximaal 100 plaatsen.</p>
-                      <p className="mt-2 leading-7">Verzeker je van een plek bij de lancering.</p>
-                    </div>
-                    <a
-                      href="https://forms.gle/JXyYdhcaZqjm9niN7"
-                      className="inline-flex min-h-12 w-full sm:w-auto shrink-0 items-center justify-center rounded-lg bg-(--ssc-story-parchment) px-6 py-3 text-lg font-semibold text-(--ssc-river-night)! transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--ssc-story-parchment)"
-                    >
-                      Meld je aan
-                      <span aria-hidden="true" className="ml-3">→</span>
-                    </a>
-                  </div>
-                  <p className="mt-5 text-base leading-7">Aanmelden via Google Forms.</p>
-                  <p className="mt-1 max-w-3xl text-base leading-7">
-                    Je gegevens worden uitsluitend gebruikt voor de organisatie van
-                    dit evenement, tenzij je expliciet toestemming geeft voor onze
-                    nieuwsbrief.
-                  </p>
-                </div>
-
-                <h3 className="mt-7 text-3xl text-(--ssc-kankantrie-root)">
-                  Wat kun je verwachten?
-                </h3>
-                <ul className="mt-4 space-y-3 text-lg leading-8">
-                  <IbisBullet text="Een inspirerend middagprogramma met een talkshow vol verhalen en verbinding." />
-                  <IbisBullet text="Ruimte om te netwerken met gelijkgestemden." />
-                  <IbisBullet text="Een gezellige afsluitende borrel om na te praten." />
-                </ul>
-              </div>
-
-              <a
-                href="/lancering-29-november-2026.png"
-                className="mx-auto block w-full max-w-sm rounded-lg underline underline-offset-4 hover:decoration-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--ssc-river-night) lg:max-w-none"
-              >
-                <Image
-                  src="/lancering-29-november-2026.png"
-                  alt="Flyer voor de lancering van Sranan Story Collective op 29 november 2026 in Zandkasteel. Alle evenementgegevens staan ook in deze sectie."
-                  width={1120}
-                  height={1584}
-                  sizes="(min-width: 1024px) 320px, (min-width: 480px) 384px, calc(100vw - 72px)"
-                  className="h-auto w-full rounded-lg border border-(--ssc-kankantrie-root)/15"
-                />
-                <span className="mt-3 inline-flex min-h-11 items-center text-base">
-                  Bekijk de flyer op volledig formaat
-                </span>
-              </a>
+            <div className="p-5 sm:p-8 lg:p-10">
+              <p className="max-w-3xl text-lg leading-8">
+                Op zondag 29 november 2026 lanceerden we samen met de Suriname
+                Time Machine het Sranan Story Collective in Zandkasteel,
+                Amsterdam-Zuidoost. Het werd een middag met een talkshow,
+                verhalen over meegebrachte voorwerpen en een afsluitende
+                borrel. Dank aan iedereen die erbij was!
+              </p>
+              <p className="mt-4 max-w-3xl text-lg leading-8">
+                Wil je op de hoogte blijven of zelf een verhaal delen? Mail ons
+                op{' '}
+                <a
+                  href="mailto:Srananstorycollective@huygens.knaw.nl"
+                  className="border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
+                >
+                  Srananstorycollective@huygens.knaw.nl
+                </a>
+                .
+              </p>
             </div>
           </div>
         </section>
