@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage() {
         Privacybeleid
       </h1>
       <p className="mt-4 text-sm text-(--ssc-river-night)/70">
-        Laatst bijgewerkt: 30 november 2026
+        Laatst bijgewerkt: 8 december 2026
       </p>
 
       <section className="mt-10 space-y-4 leading-8 text-(--ssc-river-night)/92">
@@ -92,9 +92,11 @@ export default function PrivacyPolicyPage() {
         <p>
           We gebruiken deze gegevens alleen om je de nieuwsbrief van het Sranan
           Story Collective te sturen, ongeveer één keer per kwartaal. Je
-          interesses helpen ons de nieuwsbrief beter te maken. Als we
-          overstappen op een nieuwsbriefdienst van de KNAW of het Huygens
-          Instituut, nemen we je gegevens daarin mee en laten we je dat weten.
+          interesses helpen ons de nieuwsbrief beter te maken. We bewaren de
+          adreslijst in de beveiligde Microsoft 365-omgeving van de KNAW. Voor
+          het versturen van de nieuwsbrief gebruiken we het nieuwsbriefsysteem
+          van het KNAW Humanities Cluster. We delen je gegevens niet met
+          anderen.
         </p>
         <p>
           Afmelden kan altijd, via de link in de nieuwsbrief of door te mailen
@@ -104,6 +106,17 @@ export default function PrivacyPolicyPage() {
             className="[overflow-wrap:anywhere] border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
           >
             Srananstorycollective@huygens.knaw.nl
+          </a>
+          .
+        </p>
+        <p>
+          Heb je vragen of klachten over je privacy, dan kun je ook terecht bij
+          de functionaris gegevensbescherming van de KNAW:{' '}
+          <a
+            href="mailto:fg@knaw.nl"
+            className="border-b border-(--ssc-ibis-red)/60 pb-0.5 hover:border-(--ssc-river-night)"
+          >
+            fg@knaw.nl
           </a>
           .
         </p>
