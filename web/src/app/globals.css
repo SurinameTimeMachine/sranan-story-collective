@@ -62,9 +62,9 @@ h3 {
   color: #fff;
 }
 
-/* Keep anchored sections clear of the wrapping sticky navigation. */
+/* Keep anchored sections clear of the sticky header. */
 html {
-  scroll-padding-top: 11rem;
+  scroll-padding-top: 5rem;
 }
 
 h1,
@@ -79,18 +79,6 @@ dd {
 a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 4px;
-}
-
-@media (min-width: 640px) {
-  html {
-    scroll-padding-top: 9rem;
-  }
-}
-
-@media (min-width: 1024px) {
-  html {
-    scroll-padding-top: 6rem;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

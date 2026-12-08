@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-html-link-for-pages -- Native anchors keep repeated section navigation reliable, including from other pages. */
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -22,48 +21,6 @@ export default function SiteHeader() {
             Sranan Story Collective
           </span>
         </Link>
-
-        <nav
-          aria-label="Hoofdnavigatie"
-          className="flex w-full flex-wrap items-center gap-x-3 gap-y-1 text-sm font-semibold text-(--ssc-river-night) lg:w-auto lg:gap-x-5"
-        >
-          <a
-            href="/#lancering"
-            className="inline-flex min-h-11 items-center border-b-2 border-transparent transition-colors hover:border-(--ssc-ibis-red)/70 hover:text-(--ssc-river-night)"
-          >
-            Lancering
-          </a>
-          <a
-            href="/#collectief"
-            className="inline-flex min-h-11 items-center border-b-2 border-transparent transition-colors hover:border-(--ssc-ibis-red)/70 hover:text-(--ssc-river-night)"
-          >
-            Collectief
-          </a>
-          <a
-            href="/#tijdmachine"
-            className="inline-flex min-h-11 items-center border-b-2 border-transparent transition-colors hover:border-(--ssc-ibis-red)/70 hover:text-(--ssc-river-night)"
-          >
-            Suriname Time Machine
-          </a>
-          <a
-            href="/#team"
-            className="inline-flex min-h-11 items-center border-b-2 border-transparent transition-colors hover:border-(--ssc-ibis-red)/70 hover:text-(--ssc-river-night)"
-          >
-            Team
-          </a>
-          <a
-            href="/#nieuwsbrief"
-            className="inline-flex min-h-11 items-center border-b-2 border-transparent transition-colors hover:border-(--ssc-ibis-red)/70 hover:text-(--ssc-river-night)"
-          >
-            Nieuwsbrief
-          </a>
-          <a
-            href="/#bereik"
-            className="inline-flex min-h-11 items-center border-b-2 border-transparent transition-colors hover:border-(--ssc-ibis-red)/70 hover:text-(--ssc-river-night)"
-          >
-            Bereik
-          </a>
-        </nav>
       </div>
     </header>
   );
